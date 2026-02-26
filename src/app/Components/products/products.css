@@ -1,0 +1,16 @@
+.products {
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.products-container {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.products {
+  flex: 1;
+}

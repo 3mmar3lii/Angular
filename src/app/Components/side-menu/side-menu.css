@@ -1,0 +1,33 @@
+.side-menu {
+  width: 250px;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+.menu-content {
+  text-align: center;
+}
+
+.menu-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.menu-list li:hover {
+  color: #007bff;
+}
+
+.side-menu {
+  width: 250px;
+}
